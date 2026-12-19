@@ -1,0 +1,15 @@
+ABU AL-KHAIR - Shared Database Setup
+
+Production uses the shared Neon Postgres database.
+
+Vercel / Neon:
+- Keep the Neon integration connected to Production.
+- The app accepts the standard Neon/Vercel connection variables automatically.
+- Redeploy after the integration or environment variables change.
+- Do not hard-code the database connection string into the source.
+
+Login:
+- Starter username: admin
+- Starter password: 4321
+- If an older shared_settings row contains stale starter credentials, the first successful admin/4321 login performs a one-time reconciliation.
+- After that first successful login, or after any account change, the reconciliation is permanently locked and the server will not silently reset the credentials.

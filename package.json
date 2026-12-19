@@ -1,0 +1,22 @@
+{
+  "name": "abu-al-khair-system",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "vite build y",
+    "verify": "node scripts/verify.mjs"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.1.0",
+    "better-sqlite3": "^13.0.3",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "vite": "^8.2.0",
+    "@vitejs/plugin-react": "^6.0.4"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}
